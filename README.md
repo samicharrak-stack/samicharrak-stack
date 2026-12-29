@@ -1,18 +1,10 @@
 <div align="center">
-  <h1>Hi, I'm Sami Charrak 👋</h1>
-  <p>
-    <strong>Front-End Developer · UI/UX Designer · Mobile & Bot Developer</strong>
-  </p>
-  <p>
-    I turn ideas into clean, useful digital experiences — from responsive web apps<br />
-    and mobile companions to smart bots and automation tools.
-  </p>
 
-  <p>
-    <a href="https://samicharrak21-rgb.github.io/samicharrak21.github.io/" target="_blank">
-      <img src="https://img.shields.io/badge/Explore_My_Portfolio-C6FF00?style=for-the-badge&logo=googlechrome&logoColor=111111" alt="Explore Sami Charrak's portfolio" />
-    </a>
-  </p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="assets/hero-light.svg" />
+  <img src="assets/hero-dark.svg" width="100%" alt="Hi, I’m Sami Charrak — Front-End Developer · UI/UX Designer · Mobile &amp; Bot Developer. Algeria, remote-friendly, open to projects and collaborations." />
+</picture>
 
   <p>
     <a href="https://www.linkedin.com/in/sami-charrak-83ab86380/" target="_blank">
@@ -29,14 +21,25 @@
     </a>
   </p>
 
-  <p>
-    📍 Algeria &nbsp;·&nbsp; 🌍 Remote-friendly &nbsp;·&nbsp; 💡 Open to projects and collaborations
-  </p>
+
+<a href="https://samicharrak21-rgb.github.io/samicharrak21.github.io/"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/button-portfolio-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="assets/button-portfolio-light.svg" />
+  <img src="assets/button-portfolio-dark.svg" width="60%" alt="Explore my portfolio" />
+</picture></a>
+
 </div>
 
 ---
 
-## 👨‍💻 About Me
+## About Me
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/about-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="assets/about-light.svg" />
+  <img src="assets/about-dark.svg" width="100%" alt="Understand. Simplify. Build it well. About Sami Charrak." />
+</picture>
+
 
 I'm a developer and UI/UX enthusiast who cares about both **how a product works** and **how it feels to use**. I enjoy transforming an early idea into a polished experience with thoughtful interfaces, reliable functionality, and attention to the smallest details.
 
@@ -63,59 +66,67 @@ I'm a developer and UI/UX enthusiast who cares about both **how a product works*
 
 ---
 
-## ⭐ Selected Work
+## Selected Work
 
-<table>
-  <thead>
-    <tr>
-      <th>Project</th>
-      <th>Overview</th>
-      <th>Explore</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td><strong>Sakina · سكينة</strong><br /><sub>Mobile App</sub></td>
-      <td>A calm, ad-free daily companion for prayer times, Qur'an, adhkar, tasbih, qibla, and home-screen widgets.</td>
-      <td><a href="https://sakina-woad.vercel.app/">Website ↗</a><br /><a href="https://www.mediafire.com/file/55cml1urf2r1ws8/sakina.apk/file">APK ↓</a></td>
-    </tr>
-    <tr>
-      <td><strong>CineAI</strong><br /><sub>Web Experience</sub></td>
-      <td>An Arabic entertainment platform for discovering movies and series through a fast, immersive interface.</td>
-      <td><a href="https://samicharrak21-rgb.github.io/cinema.github.io/">Live project ↗</a></td>
-    </tr>
-    <tr>
-      <td><strong>Diwan Al-Andalus</strong><br /><sub>Heritage Platform</sub></td>
-      <td>A digital space dedicated to Andalusian poetry and muwashahat, pairing cultural content with an elegant reading experience.</td>
-      <td><a href="https://samicharrak21-rgb.github.io/daywan.github.io/">Live project ↗</a></td>
-    </tr>
-    <tr>
-      <td><strong>Muslim</strong><br /><sub>Web Companion</sub></td>
-      <td>Prayer times, Qur'an, and daily adhkar brought together in one accessible online experience.</td>
-      <td><a href="https://muslim2.lovable.app/">Live project ↗</a></td>
-    </tr>
-    <tr>
-      <td><strong>Codenames Arabic</strong><br /><sub>Multiplayer Game</sub></td>
-      <td>An Arabic adaptation of the popular word game, designed for playing online with friends.</td>
-      <td><a href="https://samicharrak21-rgb.github.io/codenames.github.io/">Play now ↗</a></td>
-    </tr>
-    <tr>
-      <td><strong>Taher Bot</strong><br /><sub>Discord System</sub></td>
-      <td>A multi-system community bot featuring an economy, RPG dungeons, leveling, and custom image cards.</td>
-      <td><a href="https://github.com/samicharrak-stack/taher">Source code ↗</a></td>
-    </tr>
-  </tbody>
-</table>
+<a href="https://sakina-woad.vercel.app/">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/project-sakina-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="assets/project-sakina-light.svg" />
+  <img src="assets/project-sakina-dark.svg" width="100%" alt="Sakina — Mobile app. A calm, ad-free daily companion for prayer times, Qur’an, adhkar, tasbih, qibla, and home-screen widgets." />
+</picture>
+</a>
 
-<div align="center">
-  <a href="https://samicharrak21-rgb.github.io/samicharrak21.github.io/#work">
-    <strong>View more projects in my portfolio →</strong>
-  </a>
-</div>
+<a href="https://samicharrak21-rgb.github.io/cinema.github.io/">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/project-cineai-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="assets/project-cineai-light.svg" />
+  <img src="assets/project-cineai-dark.svg" width="100%" alt="CineAI — Web experience. An Arabic entertainment platform for discovering movies and series through a fast, immersive interface." />
+</picture>
+</a>
+
+<a href="https://samicharrak21-rgb.github.io/daywan.github.io/">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/project-diwan-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="assets/project-diwan-light.svg" />
+  <img src="assets/project-diwan-dark.svg" width="100%" alt="Diwan Al-Andalus — Heritage platform. A digital space for Andalusian poetry and muwashahat, pairing cultural content with an elegant reading experience." />
+</picture>
+</a>
+
+<a href="https://muslim2.lovable.app/">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/project-muslim-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="assets/project-muslim-light.svg" />
+  <img src="assets/project-muslim-dark.svg" width="100%" alt="Muslim — Web companion. Prayer times, Qur’an, and daily adhkar brought together in one accessible online experience." />
+</picture>
+</a>
+
+<a href="https://samicharrak21-rgb.github.io/codenames.github.io/">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/project-codenames-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="assets/project-codenames-light.svg" />
+  <img src="assets/project-codenames-dark.svg" width="100%" alt="Codenames Arabic — Multiplayer game. An Arabic adaptation of the popular word game, designed for playing online with friends." />
+</picture>
+</a>
+
+<a href="https://github.com/samicharrak-stack/taher">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/project-taher-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="assets/project-taher-light.svg" />
+  <img src="assets/project-taher-dark.svg" width="100%" alt="Taher Bot — Discord system. A multi-system community bot featuring an economy, RPG dungeons, leveling, and custom image cards." />
+</picture>
+</a>
+
+[Download Sakina APK](https://www.mediafire.com/file/55cml1urf2r1ws8/sakina.apk/file) · [View more projects](https://samicharrak21-rgb.github.io/samicharrak21.github.io/#work)
 
 ---
 
-## 🛠️ Tech Stack & Tools
+## Tech Stack & Tools
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="assets/stack-light.svg" />
+  <img src="assets/stack-dark.svg" width="100%" alt="Languages, frameworks, bots, design, and development tools." />
+</picture>
 
 ### Languages
 
@@ -179,31 +190,26 @@ I'm a developer and UI/UX enthusiast who cares about both **how a product works*
 
 ---
 
-## 🤝 Let's Build Something Useful
+## Let’s Build Something Useful
 
-Have a project, a product idea, or a community that needs a custom tool? I'm always interested in meaningful projects, creative collaborations, and new challenges.
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/contact-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="assets/contact-light.svg" />
+  <img src="assets/contact-dark.svg" width="100%" alt="Let’s build something useful. Contact Sami at samicharrak21@gmail.com." />
+</picture>
 
-<div align="center">
-  <p>
-    <a href="https://samicharrak21-rgb.github.io/samicharrak21.github.io/" target="_blank">
-      <img src="https://img.shields.io/badge/Visit_My_Portfolio-C6FF00?style=for-the-badge&logo=googlechrome&logoColor=111111" alt="Visit Sami Charrak's portfolio" />
-    </a>
-    <a href="mailto:samicharrak21@gmail.com?subject=Project%20Inquiry%20from%20GitHub">
-      <img src="https://img.shields.io/badge/Let's_Talk-0D1117?style=for-the-badge&logo=gmail&logoColor=C6FF00" alt="Contact Sami Charrak by email" />
-    </a>
-  </p>
-
-  <p>
-    <a href="https://www.linkedin.com/in/sami-charrak-83ab86380/">LinkedIn</a> ·
-    <a href="https://x.com/samicharrak21">X</a> ·
-    <a href="https://www.instagram.com/s.xqg/">Instagram</a> ·
-    <a href="https://t.me/arabic_andalus">Telegram</a> ·
-    <a href="https://discord.gg/rq79jJxH45">Discord</a>
-  </p>
-</div>
-
----
+Have a project, a product idea, or a community that needs a custom tool? I’m always interested in meaningful projects, creative collaborations, and new challenges.
 
 <div align="center">
-  <sub>Thanks for stopping by — feel free to explore my work and reach out.</sub>
+
+<a href="mailto:samicharrak21@gmail.com?subject=Project%20Inquiry%20from%20GitHub"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/button-email-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="assets/button-email-light.svg" />
+  <img src="assets/button-email-dark.svg" width="42%" alt="Let’s talk" />
+</picture></a>
+
+[LinkedIn](https://www.linkedin.com/in/sami-charrak-83ab86380/) · [X](https://x.com/samicharrak21) · [Instagram](https://www.instagram.com/s.xqg/) · [Telegram](https://t.me/arabic_andalus) · [Discord](https://discord.gg/rq79jJxH45)
+
+<sub>Thoughtful interfaces. Useful tools. Thanks for stopping by.</sub>
+
 </div>

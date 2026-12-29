@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/avatar.png" width="120" height="120" alt="Sami Charrak — personal avatar" />
+
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg" />
